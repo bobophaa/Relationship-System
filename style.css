@@ -1,0 +1,164 @@
+
+      body {
+        margin: 0;
+        padding: 0;
+        font-family: "Poppins", sans-serif;
+        background: linear-gradient(135deg, #ffb6d9, #ffd6e9);
+      }
+
+      h1 {
+        text-align: center;
+        margin-top: 50px;
+       margin-bottom: 50px;
+
+        font-size: 45px;
+        color: #d10a76;
+        font-weight: 600;
+        text-shadow: 1px 1px 3px white;
+      }
+
+      .container {
+        width: 90%;
+        margin: auto;
+        margin-top: 30px;
+        display: flex;
+        gap: 20px;
+        flex-wrap: wrap;
+      }
+
+      .love-form {
+        background: #fff;
+        padding: 45px;
+        border-radius: 25px;
+        width: 330px;
+        box-shadow: 0 0 20px rgba(255, 0, 100, 0.2);
+        border: 2px solid #ff88bb;
+        position: relative;
+      }
+
+      .love-form::before {
+        content: "❤";
+        font-size: 60px;
+        color: #ff4d94;
+        position: absolute;
+        top: -30px;
+        right: -10px;
+        opacity: 0.4;
+      }
+
+      .love-form h2 {
+        text-align: center;
+        color: #d10a76;
+        margin-bottom: 15px;
+        font-weight: 600;
+      }
+
+      .love-form input,
+      .love-form select,
+      .love-form textarea {
+        width: 100%;
+        padding: 12px;
+        margin-top: 12px;
+        border-radius: 12px;
+        border: 2px solid #ff9ac6;
+        background: #fff7fa;
+        font-size: 14px;
+        outline: none;
+      }
+
+      .love-form textarea {
+        resize: vertical;
+        min-height: 80px;
+      }
+
+      .error-msg {
+        color: #e60000;
+        font-size: 12px;
+        margin-top: 3px;
+        height: 14px;
+      }
+
+      .buttons {
+        margin-top: 15px;
+        display: flex;
+        justify-content: space-between;
+      }
+
+      .btn-save {
+        background: #ff4da6;
+        color: white;
+        padding: 10px 20px;
+        border-radius: 12px;
+        border: none;
+        cursor: pointer;
+        font-weight: 600;
+      }
+
+      .btn-clear {
+        background: #b3b3b3;
+        color: white;
+        padding: 10px 20px;
+        border-radius: 12px;
+        border: none;
+        cursor: pointer;
+        font-weight: 600;
+      }
+
+      .btn-save:hover {
+        background: #d10a76;
+      }
+      .btn-clear:hover {
+        background: #8a8a8a;
+      }
+
+      .love-table-card {
+        flex: 1;
+        background: white;
+        padding: 20px;
+        border-radius: 25px;
+        box-shadow: 0 0 20px rgba(255, 0, 150, 0.25);
+        border: 2px solid #ffa7d1;
+        overflow-x: auto;
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        text-align: center;
+        margin-top: 10px;
+      }
+
+      th {
+        background: #ff9ac6;
+        color: white;
+        padding: 16px 20px;
+
+        font-size: 15px;
+        letter-spacing: 1px;
+      }
+
+      td {
+        padding: 14px 18px;
+        background: #fff0f6;
+        border-bottom: 3px solid #ffd0e6;
+        font-size: 14px;
+      }
+
+      .btn-edit {
+        background: #ff6fb1;
+        color: white;
+        border: none;
+        padding: 6px 12px;
+        border-radius: 8px;
+        cursor: pointer;
+      }
+
+      .btn-delete {
+        background: #ff1a75;
+        color: white;
+        border: none;
+        padding: 6px 12px;
+        border-radius: 8px;
+        cursor: pointer;
+      }
+ 

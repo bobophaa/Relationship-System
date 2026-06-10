@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Love Relationship Management</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+  <body>
+    <h1>LOVE RELATIONSHIP MANAGEMENT</h1>
+
+    <div class="container">
+      <div class="love-form">
+        <h2>💗Couple Information</h2>
+
+        <input type="text" id="p1" placeholder="Enter your name" />
+        <div id="error-p1" class="error-msg"></div>
+
+        <input type="text" id="p2" placeholder="Enter your lover's name" />
+        <div id="error-p2" class="error-msg"></div>
+
+        <textarea
+          id="loveMessage"
+          placeholder="Write a love message..."
+        ></textarea>
+        <div id="error-loveMessage" class="error-msg"></div>
+
+        <input type="date" id="anniversary" />
+        <div id="error-anniversary" class="error-msg"></div>
+
+        <select id="status">
+          <option value="">Choose Status</option>
+          <option value="Crush">Crush</option>
+          <option value="Talking">Talking</option>
+          <option value="Dating">Dating</option>
+          <option value="Strong Relationship">Strong Relationship</option>
+          <option value="Engaged">Engaged</option>
+          <option value="Married">Married</option>
+        </select>
+        <div id="error-status" class="error-msg"></div>
+
+        <div class="buttons">
+          <button class="btn-save" onclick="saveData()">Save</button>
+          <button class="btn-clear" onclick="clearForm()">Clear</button>
+        </div>
+      </div>
+
+      <div class="love-table-card">
+        <h2 style="color: #d10a76; text-align: center">Relationship Records</h2>
+
+        <table id="loveTable">
+          <thead>
+            <tr>
+              <th>Partner 1</th>
+              <th>Partner 2</th>
+              <th>Love Message</th>
+              <th>Anniversary</th>
+              <th>Status</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+    <script src="main.js"></script>
+  </body>
+</html>
